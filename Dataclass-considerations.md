@@ -27,8 +27,8 @@ The requirements for this are quite lengthy:
   - **Data source:** Each data array needs to carry its own data source information, as data in the CombinedData class might originate from multiple sources (Masks, for example). Not sure what this would look like when multiple data sources are underpinning a data array (for example intensity of one source, which has been subtracted with data from another)
 
 # Open questions
-Q: How can we ensure reprocessing of data is possible?
-Q: Consider leveraging Tiled for data I/O
-Q: What design decisions would make graph-visualisation work easier later on (step_id with Dewey decimal system?). Dictionary of sets?
-Q: How to do frame caching cleverly? (e.g. preprocessed backgrounds, detector efficiency)
-Q: Do we need to specify data dimensions, associated axes, etc. in the expanded manner like NeXus does, or is it sufficient to indicate data dimensions/rank
+  - Q: How can we ensure reprocessing of data is possible?
+  - Q: Consider leveraging Tiled for data I/O. That might offload a lot of data I/O to SEP (Somebody Else’s Problem). 
+  - Q: What design decisions would make graph-visualisation work easier later on (step_id with Dewey decimal system?). Nested list of steps?
+  - Q: How to do frame caching cleverly? (e.g. preprocessed backgrounds, detector efficiency)
+  - Q: Do we need to specify data dimensions, associated axes, etc. in the expanded manner like NeXus does, or is it sufficient to indicate data dimensions/rank
