@@ -32,3 +32,7 @@ The requirements for this are quite lengthy:
   - Q: What design decisions would make graph-visualisation work easier later on (step_id with Dewey decimal system?). Nested list of steps?
   - Q: How to do frame caching cleverly? (e.g. preprocessed backgrounds, detector efficiency)
   - Q: Do we need to specify data dimensions, associated axes, etc. in the expanded manner like NeXus does, or is it sufficient to indicate data dimensions/rank
+
+# Example dataclass design: 
+
+![image](https://github.com/user-attachments/assets/bbb24806-9c78-47fe-a1c9-a6055a2aaaaf)
