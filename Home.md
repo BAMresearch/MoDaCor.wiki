@@ -4,6 +4,8 @@ To develop a Python-based data corrections library for X-ray and neutron data th
 - Functionality for handling units, resolution, and propagating (optionally multiple) uncertainties.
 - Support for diverse scientific techniques, ensuring broad applicability across X-ray and neutron datasets.
 
+In this package, we hopefully can maintain simplicity and clarity without much impact on performance. 
+
 ## Key Focus Areas
 The library aims to be highly modular and as correct and fast as feasible. The library should be constructed in a pragmatic manner, i.e. using well-maintained existing packages where possible. 
 
