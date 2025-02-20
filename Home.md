@@ -9,3 +9,6 @@ The library aims to be highly modular and as correct and fast as feasible. The l
 
 TOF Neutrons are, at least for now, not the focus of this package. Due to significant differences in data handling and processing needs, monochromatic and TOF datasets should be handled separately, reducing complexity and minimizing scope bloat.
 
+## example correction graph with divergent and convergent nodes: 
+![image](https://github.com/user-attachments/assets/7c10dee3-9e27-4bf2-a22d-2db6b00bb314)
+
