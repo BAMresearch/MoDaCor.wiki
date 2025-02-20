@@ -14,3 +14,8 @@ TOF Neutrons are, at least for now, not the focus of this package. Due to signif
 ## example correction graph with divergent and convergent nodes: 
 ![image](https://github.com/user-attachments/assets/7c10dee3-9e27-4bf2-a22d-2db6b00bb314)
 
+## more details on corrections: 
+[This paper](https://doi.org/10.1107/S1600576717015096) describes the full correction sequence that's worked well for many samples. 
+Many of the corrections themselves are described [in this paper](http://dx.doi.org/10.1088/0953-8984/25/38/383201). 
+
+
