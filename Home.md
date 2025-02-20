@@ -1,5 +1,5 @@
 ## Goal
-To develop a Python-based data corrections library for X-ray and neutron data that will improve on Reductus and DAWN’s approaches by adding:
+To develop a Python-based data corrections library for X-ray and neutron data that will improve on Reductus, adcorr and DAWN’s approaches by adding:
 - Modular architecture with separation for universal, technique-specific, and instrument-specific components.
 - Functionality for handling units, resolution, and propagating (optionally multiple) uncertainties.
 - Support for diverse scientific techniques, ensuring broad applicability across X-ray and neutron datasets.
