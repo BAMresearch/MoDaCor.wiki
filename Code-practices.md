@@ -13,7 +13,7 @@ We've agreed on using the following header for all python files:
 
 from __future__ import annotations
 __coding__ = "utf-8"
-__authors__ = ["Brian R. Pauw"] # add names to the list as appropriate
+__authors__ = ["Anton Contributor"] # add names to the list as appropriate
 __copyright__ = "Copyright 2025, The MoDaCor team"
 __date__ = "24/05/2025"
 __status__ = "Development"  # "Development", "Production"
